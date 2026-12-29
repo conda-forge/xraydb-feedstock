@@ -5,7 +5,7 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/xraydb-feedstoc
 
 Home: https://github.com/xraypy/XrayDB
 
-Package license: Public Domain
+Package license: MIT AND CC0-1.0
 
 Summary: X-rayDB: X-ray Reference Data in SQLite
 
